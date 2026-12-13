@@ -951,8 +951,8 @@ class comanderconfig:
 def validasi_path():
     if not DATA_DIR.is_dir():
         raise FileNotFoundError(
-            f"file ppt tidak dalam folder: {DATA_DIR}. harap masukkan file ppt ya\n"
-            f"atur kembali difile .env, dan silahkan baca README.md ya"
+            f"folder presentasi tidak di temukan: {DATA_DIR}. harap masukkan file ppt ya\n"
+            f"atur kembali di file .env, dan silahkan baca README.md ya"
         )
 
 
