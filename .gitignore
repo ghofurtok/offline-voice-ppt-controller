@@ -1,0 +1,28 @@
+# Folder model & data besar
+models/
+# file lock Office (sisa dari PowerPoint yang terbuka)
+~$*
+
+# Konfigurasi IDE (PyCharm)
+.idea/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# rekaman dan data benchmark
+hasil_eksperimen/
+*.wav
+benchmark_hasil*.csv
+
+
+# Environment & rahasia
+.env
+venv/
+.venv/
+
+# File log (opsional, agar repo tetap bersih)
+*.log
+EOF
+
+file/*.pptx

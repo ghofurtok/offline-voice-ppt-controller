@@ -1,0 +1,8 @@
+vosk
+sounddevice
+numpy
+scipy
+rapidfuzz
+faster-whisper
+pywin32; sys_platform == "win32"
+python-dotenv
